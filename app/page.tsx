@@ -279,6 +279,14 @@ export default function Home() {
               link: "https://drive.google.com/file/d/1lW0LHinVv4KIV31A5TqfkxQoC5GWiUpB"
             },
             {
+              text: "Research Paper: Applied Data Science Techniques for Credit Card Fraud Detection (2025)",
+              link: "https://drive.google.com/file/d/1lIIY9wdb38lNKCqDbnLFQs-IYZO8ed6q"
+            },
+            {
+              text: "Research Paper: Solscribe - Blockchain Powered Data Labeling (2025)",
+              link: "https://drive.google.com/file/d/1VQqEHtqCCCeWjdA2nSW6FpvE6yELkeHf"
+            },
+            {
               text: "Specialized in Blockchain and AI Applications with courses on Smart Contracts, Decentralized Systems"
             },
           ],
